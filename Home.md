@@ -11,7 +11,7 @@ API's
 * [Authentication](Authentication API's)
 * Sports API's
 * [Add Team](Add Team API)
-* [Add Medal](Add Medal API)
+* [Add Medal](https://github.com/Jeevapranesh123/Sports-Tournament-API/wiki/Add-Medal-API)
 * [Search Team](Search Team API)
 
 
